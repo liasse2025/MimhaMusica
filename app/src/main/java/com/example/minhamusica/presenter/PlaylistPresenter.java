@@ -33,6 +33,7 @@ public class PlaylistPresenter implements PlaylistContract.Presenter {
             // Quando a lista muda, manda a View se atualizar
             view.displayPlaylists(playlists);
 
+
         };
     }
 
