@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MinhaMusica</string>
+    <string name="song_icon_desc">Ícone da música</string>
+    <string name="menu_icon_desc">Opções de menu para a música</string>
+</resources>

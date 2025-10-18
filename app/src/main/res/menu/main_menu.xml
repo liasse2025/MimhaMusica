@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Item de Reconhecimento ACRCloud - NOVO -->
+    <item
+        android:id="@+id/action_recognize"
+        android:icon="@drawable/ic_mic"
+        android:title="Identificar Música"
+        app:showAsAction="ifRoom" />
+
+    <!-- Item de Busca Existente (baseado no seu código anterior) -->
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="Buscar"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+
+</menu>
