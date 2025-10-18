@@ -66,7 +66,7 @@ public class MusicService extends android.app.Service implements
         }
     }
 
-    // --- MÉTODO QUE ESTAVA FALTANDO ---
+
     public void setListener(OnPlaybackUpdateListener listener) {
         this.listener = listener;
     }
@@ -109,7 +109,7 @@ public class MusicService extends android.app.Service implements
         mediaSession.setActive(true);
     }
 
-    // --- MÉTODOS DE CONTROLE PÚBLICOS (CHAMADOS PELO PRESENTER) ---
+
 
     public void setSongList(List<Song> songs) {
         this.songList = songs;
@@ -161,7 +161,7 @@ public class MusicService extends android.app.Service implements
         this.isRepeatOne = repeat;
     }
 
-    // --- LISTENERS DO MEDIAPLAYER ---
+
 
     @Override
     public void onPrepared(MediaPlayer mp) {
@@ -188,7 +188,7 @@ public class MusicService extends android.app.Service implements
         return true;
     }
 
-    // --- LÓGICA DA MEDIASESSION ---
+
 
     private void updateMediaSessionState(int state) {
         long position = mediaPlayer != null ? mediaPlayer.getCurrentPosition() : 0;
@@ -309,7 +309,7 @@ public class MusicService extends android.app.Service implements
                 .build();
     }
 
-    // --- SEEKBAR UPDATER ---
+
     private void setupSeekBarUpdater() {
         updateSeekBarRunnable = () -> {
             if (isPlaying() && listener != null) {

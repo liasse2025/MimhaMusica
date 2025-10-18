@@ -32,7 +32,7 @@ public interface MusicPlayerContract {
         void addToPlaylistClicked(Song song);
         void addSongToExistingPlaylist(int playlistId, Song song);
 
-        // --- MÉTODO DE BUSCA ADICIONADO ---
+
         void searchSongs(String query);
         void pausePlayback();
 

@@ -6,7 +6,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-// Ajustado para os imports da versão 1.3.30.jar ou similar (pacotes iniciais)
+
 import com.acrcloud.rec.ACRCloudClient;
 import com.acrcloud.rec.ACRCloudConfig;
 import com.acrcloud.rec.IACRCloudListener; // Interface correta
@@ -19,7 +19,7 @@ public class AcrCloudDelegate implements IACRCloudListener {
     private final RecognitionCallback callback;
     private boolean isInitialized = false;
 
-    // CREDENCIAIS (FORNECIDAS PELO USUÁRIO)
+
     private static final String ACCESS_KEY = "31d940b7d80ef62fdd59eb3756c73708";
     private static final String SECRET_KEY = "WWrD5ngL8sl0aqLbasylNBG0fwm15q8rnUgI83oI";
     // HOST CRÍTICO PARA EVITAR o erro 404
@@ -52,11 +52,10 @@ public class AcrCloudDelegate implements IACRCloudListener {
         config.recMode = ACRCloudConfig.ACRCloudRecMode.REC_MODE_REMOTE;
         config.requestOnceTimeoutMS = TIMEOUT_MS; // Correção do usuário
 
-        // CORREÇÃO FINAL PARA O LISTENER: Atribui o listener diretamente ao campo 'config.listener'
-        // Esta é a abordagem mais robusta quando setListener/setResultListener falham.
+
         config.acrcloudListener = this;
 
-        // CORREÇÃO DO USUÁRIO: O método correto é 'initWithConfig'
+
         isInitialized = acrCloudClient.initWithConfig(config);
 
         if (isInitialized) {
@@ -92,7 +91,7 @@ public class AcrCloudDelegate implements IACRCloudListener {
         }
     }
 
-    // --- MÉTODOS IACRCloudListener ---
+
 
     @Override
     public void onResult(ACRCloudResult acrCloudResult) {
@@ -109,7 +108,7 @@ public class AcrCloudDelegate implements IACRCloudListener {
 
     @Override
     public void onVolumeChanged(double volume) {
-        // Nada a fazer, mas o método deve estar implementado
+
     }
     public void onNotice(String notice) {
         Log.d(TAG, "ACRCloud Notice: " + notice);
