@@ -59,11 +59,11 @@ public class PlaylistPresenter implements PlaylistContract.Presenter {
 
     @Override
     public void playlistClicked(PlaylistEntity playlist) {
-        // Pede ao repositório para buscar as músicas desta playlist
+
         playlistRepository.getSongsForPlaylist(playlist.getId(), new PlaylistRepository.SongsLoadCallback() {
             @Override
             public void onSongsLoaded(List<Song> songs) {
-                // Quando as músicas chegarem, manda a View abrir a tela de conteúdo
+
                 view.openPlaylistContent(playlist, songs);
             }
 
@@ -76,7 +76,7 @@ public class PlaylistPresenter implements PlaylistContract.Presenter {
 
     @Override
     public void deletePlaylist(PlaylistEntity playlist) {
-        playlistRepository.delete(playlist); // Pede para o repositório deletar
+        playlistRepository.delete(playlist);
         view.showMessage("Playlist '" + playlist.getName() + "' excluída.");
     }
 
