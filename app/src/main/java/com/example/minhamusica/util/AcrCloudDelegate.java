@@ -15,6 +15,7 @@ import com.acrcloud.rec.ACRCloudResult;
 
 
 
+
 public class AcrCloudDelegate implements IACRCloudListener {
 
     private static final String TAG = "AcrCloudDelegate";
