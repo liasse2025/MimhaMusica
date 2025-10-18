@@ -12,6 +12,9 @@ import com.acrcloud.rec.ACRCloudConfig;
 import com.acrcloud.rec.IACRCloudListener; // Interface correta
 import com.acrcloud.rec.ACRCloudResult;
 
+
+
+
 public class AcrCloudDelegate implements IACRCloudListener {
 
     private static final String TAG = "AcrCloudDelegate";
